@@ -1,5 +1,7 @@
 # AnalystAI
 
+> **In plain words:** A small Python tool that answers a question about a CSV file and shows every step: it checks the data, cleans it, and checks the answer a second way in SQL. 42 tests.
+
 A small tool that answers a question about a CSV or Excel file **and shows its working**.
 
 It is not a product. It is a short, readable repo I built to show one habit: use AI if you like,
