@@ -1,0 +1,7 @@
+# Keep the same bytes on Windows and Mac. Without this, Git for Windows rewrites line endings on clone,
+# which changes files that are compared byte for byte (and the quoted line breaks inside the CSV data).
+* text=auto eol=lf
+*.csv -text
+*.png binary
+*.zip binary
+*.xlsx binary

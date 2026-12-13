@@ -1,0 +1,378 @@
+{
+  "data_quality": [
+    {
+      "rule": "duplicate_rows",
+      "column": "(all columns)",
+      "status": "fail",
+      "rows_affected": 12,
+      "detail": "12 rows are exact copies of an earlier row.",
+      "example_rows": [
+        52,
+        93,
+        102,
+        132,
+        177
+      ]
+    },
+    {
+      "rule": "duplicate_key",
+      "column": "order_id",
+      "status": "fail",
+      "rows_affected": 12,
+      "detail": "12 rows repeat a value of 'order_id' seen earlier.",
+      "example_rows": [
+        52,
+        93,
+        102,
+        132,
+        177
+      ]
+    },
+    {
+      "rule": "missing_values",
+      "column": "order_id",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0.0% missing (limit 5.0%).",
+      "example_rows": []
+    },
+    {
+      "rule": "missing_values",
+      "column": "order_date",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0.0% missing (limit 5.0%).",
+      "example_rows": []
+    },
+    {
+      "rule": "missing_values",
+      "column": "region",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0.0% missing (limit 5.0%).",
+      "example_rows": []
+    },
+    {
+      "rule": "missing_values",
+      "column": "channel",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0.0% missing (limit 5.0%).",
+      "example_rows": []
+    },
+    {
+      "rule": "missing_values",
+      "column": "quantity",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0.0% missing (limit 5.0%).",
+      "example_rows": []
+    },
+    {
+      "rule": "missing_values",
+      "column": "unit_price",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0.0% missing (limit 5.0%).",
+      "example_rows": []
+    },
+    {
+      "rule": "missing_values",
+      "column": "total",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0.0% missing (limit 5.0%).",
+      "example_rows": []
+    },
+    {
+      "rule": "missing_values",
+      "column": "delivery_days",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0.0% missing (limit 5.0%).",
+      "example_rows": []
+    },
+    {
+      "rule": "missing_values",
+      "column": "customer_rating",
+      "status": "fail",
+      "rows_affected": 24,
+      "detail": "7.69% missing (limit 5.0%).",
+      "example_rows": [
+        26,
+        38,
+        55,
+        58,
+        59
+      ]
+    },
+    {
+      "rule": "non_negative",
+      "column": "quantity",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0 rows have a negative 'quantity'.",
+      "example_rows": []
+    },
+    {
+      "rule": "non_negative",
+      "column": "unit_price",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0 rows have a negative 'unit_price'.",
+      "example_rows": []
+    },
+    {
+      "rule": "non_negative",
+      "column": "total",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0 rows have a negative 'total'.",
+      "example_rows": []
+    },
+    {
+      "rule": "non_negative",
+      "column": "delivery_days",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0 rows have a negative 'delivery_days'.",
+      "example_rows": []
+    },
+    {
+      "rule": "column_math",
+      "column": "total = quantity * unit_price",
+      "status": "fail",
+      "rows_affected": 8,
+      "detail": "8 rows differ by more than 0.01.",
+      "example_rows": [
+        1,
+        19,
+        24,
+        63,
+        221
+      ]
+    },
+    {
+      "rule": "outliers_iqr",
+      "column": "quantity",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0 values (0.0%) sit outside -4.00 to 12.00.",
+      "example_rows": []
+    },
+    {
+      "rule": "skew",
+      "column": "quantity",
+      "status": "pass",
+      "rows_affected": null,
+      "detail": "skew = 0.09 (limit 1.0). Roughly symmetric.",
+      "example_rows": []
+    },
+    {
+      "rule": "outliers_iqr",
+      "column": "unit_price",
+      "status": "fail",
+      "rows_affected": 18,
+      "detail": "18 values (5.8%) sit outside -7.35 to 55.02.",
+      "example_rows": []
+    },
+    {
+      "rule": "skew",
+      "column": "unit_price",
+      "status": "fail",
+      "rows_affected": null,
+      "detail": "skew = 1.59 (limit 1.0). Lopsided: a few large values pull the mean. Prefer medians and rank tests.",
+      "example_rows": []
+    },
+    {
+      "rule": "outliers_iqr",
+      "column": "total",
+      "status": "fail",
+      "rows_affected": 15,
+      "detail": "15 values (4.8%) sit outside -112.16 to 312.32.",
+      "example_rows": []
+    },
+    {
+      "rule": "skew",
+      "column": "total",
+      "status": "fail",
+      "rows_affected": null,
+      "detail": "skew = 1.74 (limit 1.0). Lopsided: a few large values pull the mean. Prefer medians and rank tests.",
+      "example_rows": []
+    },
+    {
+      "rule": "outliers_iqr",
+      "column": "delivery_days",
+      "status": "fail",
+      "rows_affected": 15,
+      "detail": "15 values (4.8%) sit outside -4.60 to 12.20.",
+      "example_rows": []
+    },
+    {
+      "rule": "skew",
+      "column": "delivery_days",
+      "status": "fail",
+      "rows_affected": null,
+      "detail": "skew = 2.98 (limit 1.0). Lopsided: a few large values pull the mean. Prefer medians and rank tests.",
+      "example_rows": []
+    },
+    {
+      "rule": "outliers_iqr",
+      "column": "customer_rating",
+      "status": "pass",
+      "rows_affected": 0,
+      "detail": "0 values (0.0%) sit outside -1.00 to 7.00.",
+      "example_rows": []
+    },
+    {
+      "rule": "skew",
+      "column": "customer_rating",
+      "status": "pass",
+      "rows_affected": null,
+      "detail": "skew = -0.10 (limit 1.0). Roughly symmetric.",
+      "example_rows": []
+    },
+    {
+      "rule": "label_variants",
+      "column": "region",
+      "status": "fail",
+      "rows_affected": 25,
+      "detail": "4 spellings differ only by case or spaces (e.g. [('EAST', 'East'), ('north', 'North')]).",
+      "example_rows": [
+        42,
+        59,
+        66,
+        89,
+        98
+      ]
+    },
+    {
+      "rule": "label_variants",
+      "column": "channel",
+      "status": "fail",
+      "rows_affected": 25,
+      "detail": "5 spellings differ only by case or spaces (e.g. [('Online', 'online'), ('online ', 'online')]).",
+      "example_rows": [
+        11,
+        27,
+        37,
+        62,
+        73
+      ]
+    }
+  ],
+  "data_quality_summary": {
+    "passed": 16,
+    "failed": 12,
+    "skipped": 0
+  },
+  "assumptions": [
+    {
+      "name": "normality of 'total' in online",
+      "ok": false,
+      "detail": "Shapiro p = 0.000, skew = 1.73, n = 155"
+    },
+    {
+      "name": "normality of 'total' in store",
+      "ok": false,
+      "detail": "Shapiro p = 0.000, skew = 1.57, n = 145"
+    },
+    {
+      "name": "equal spread (information only, Welch does not need it)",
+      "ok": true,
+      "detail": "Levene p = 0.117"
+    },
+    {
+      "name": "enough rows per group (30 or more)",
+      "ok": true,
+      "detail": "n = 155 and 145"
+    },
+    {
+      "name": "test choice",
+      "ok": true,
+      "detail": "At least one group is clearly skewed, so Mann-Whitney is safer than a t-test."
+    }
+  ],
+  "verification": {
+    "source": "the raw CSV file read directly by DuckDB",
+    "checks": [
+      {
+        "name": "row count after dropping exact duplicates",
+        "pandas": 300.0,
+        "sql": 300.0,
+        "status": "pass"
+      },
+      {
+        "name": "online: n",
+        "pandas": 155.0,
+        "sql": 155.0,
+        "status": "pass"
+      },
+      {
+        "name": "online: mean",
+        "pandas": 125.95619354838709,
+        "sql": 125.95619354838709,
+        "status": "pass"
+      },
+      {
+        "name": "online: sd",
+        "pandas": 107.56821881509987,
+        "sql": 107.56821881509987,
+        "status": "pass"
+      },
+      {
+        "name": "online: median",
+        "pandas": 98.52,
+        "sql": 98.52,
+        "status": "pass"
+      },
+      {
+        "name": "store: n",
+        "pandas": 145.0,
+        "sql": 145.0,
+        "status": "pass"
+      },
+      {
+        "name": "store: mean",
+        "pandas": 108.8548275862069,
+        "sql": 108.85482758620688,
+        "status": "pass"
+      },
+      {
+        "name": "store: sd",
+        "pandas": 85.32710092884591,
+        "sql": 85.32710092884592,
+        "status": "pass"
+      },
+      {
+        "name": "store: median",
+        "pandas": 85.05,
+        "sql": 85.05,
+        "status": "pass"
+      },
+      {
+        "name": "Mann-Whitney U (scipy vs ranks by hand)",
+        "pandas": 12027.5,
+        "sql": 12027.5,
+        "status": "pass"
+      },
+      {
+        "name": "median difference vs SQL medians",
+        "pandas": 13.469999999999999,
+        "sql": 13.469999999999999,
+        "status": "pass"
+      }
+    ]
+  },
+  "sensitivity": {
+    "ran": true,
+    "effect_clean": 0.0703003337041157,
+    "p_clean": 0.2930283699275854,
+    "effect_raw": 0.06466208712105637,
+    "p_raw": 0.32392477169809153,
+    "same_conclusion": true
+  },
+  "plan_notes": [
+    "No ANTHROPIC_API_KEY set. Using the rule-based planner."
+  ]
+}

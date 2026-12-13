@@ -1,0 +1,51 @@
+raw_row,column,old,new
+42,region,West ,West
+59,region, South,South
+66,region, South,South
+89,region,north,North
+98,region, South,South
+103,region,West ,West
+106,region,north,North
+124,region,north,North
+127,region,north,North
+133,region,EAST,East
+134,region,north,North
+154,region,EAST,East
+155,region, South,South
+156,region,EAST,East
+164,region,north,North
+168,region,West ,West
+185,region, South,South
+186,region, South,South
+188,region,north,North
+201,region, South,South
+224,region,West ,West
+251,region,EAST,East
+261,region,EAST,East
+265,region, South,South
+270,region,EAST,East
+11,channel,store ,store
+27,channel,Store,store
+37,channel,Online,online
+62,channel,store ,store
+73,channel,Store,store
+95,channel,online ,online
+98,channel,Store,store
+130,channel,ONLINE,online
+140,channel,online ,online
+149,channel,store ,store
+150,channel,Store,store
+179,channel,store ,store
+180,channel,store ,store
+201,channel,store ,store
+207,channel,Store,store
+220,channel,Online,online
+224,channel,store ,store
+226,channel,Online,online
+235,channel,ONLINE,online
+274,channel,Online,online
+287,channel,online ,online
+288,channel,Store,store
+295,channel,Store,store
+297,channel,ONLINE,online
+304,channel,store ,store

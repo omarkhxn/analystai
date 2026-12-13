@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+duckdb
+openpyxl
+pytest
+# optional: only needed if you want Claude to plan the analysis and answer `ask`
+anthropic
